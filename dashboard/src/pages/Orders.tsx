@@ -9,9 +9,7 @@ import {
   AlertCircle,
   ChevronLeft,
   ChevronRight,
-  Phone,
-  Calendar,
-  Package
+  Phone
 } from 'lucide-react';
 import { api } from '../services/api';
 import type { Order } from '../types';
